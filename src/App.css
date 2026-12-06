@@ -1,0 +1,52 @@
+.app {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+.app h1 {
+  margin-bottom: 30px;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0 30px;
+}
+
+.buttons button {
+  padding: 12px 18px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: white;
+  cursor: pointer;
+}
+
+.buttons button:hover {
+  background-color: #e8e8e8;
+}
+
+.admin-panel {
+  padding: 25px;
+  border: 1px solid #80c68c;
+  border-radius: 8px;
+  background-color: #e9f7ec;
+}
+
+.admin-panel h2 {
+  margin-top: 0;
+  color: #237a36;
+}
+
+.access-denied {
+  padding: 25px;
+  border: 1px solid #e5a0a0;
+  border-radius: 8px;
+  background-color: #fff0f0;
+}
+
+.access-denied h2 {
+  margin-top: 0;
+  color: #b42323;
+}
